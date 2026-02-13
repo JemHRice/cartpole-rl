@@ -63,6 +63,10 @@ Generates:
 **Training duration**: 20-30 minutes for guaranteed convergence  
 **Verified result**: Achieves 500/500 maximum reward (perfect pole balance)
 
+#### Training Progress
+
+![Learning Curve](learning_curve.png)
+
 ### Deployment
 
 Evaluate the trained agent performance:
